@@ -26,3 +26,19 @@ If you need to get access the SCORM API in your own code, `/js/scorm/wrapper.js`
   - `getStudentId`
 - Misc:
   - `isFirstSession` -- whether the user has accessed the course/SCO before (more reliable than checking for 'incomplete' lesson status)
+
+### Code sample
+See below for a working example.
+```
+Adapt.on("app:dataReady", function() {
+  var spoorConfig = Adapt.config.get('_spoor');
+  if(spoorConfig && spoorConfig._isEnabled) {
+    try {
+      var scormAPI = require('extensions/adapt-contrib-spoor/js/scorm');
+    } catch(e) {
+      console.log('Something went wrong', e);
+    }
+    console.log(scormAPI.getStudentName());
+  }
+});
+```
