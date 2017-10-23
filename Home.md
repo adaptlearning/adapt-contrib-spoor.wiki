@@ -1,4 +1,4 @@
-#Spoor  
+# Spoor  
 
 Welcome to the adapt-contrib-spoor wiki.  
 
