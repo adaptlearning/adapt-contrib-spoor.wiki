@@ -1,6 +1,6 @@
 <a href="https://github.com/adaptlearning/adapt_framework/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo_208x200.gif" alt="adapt logo"></a> 
 
-###Getting Started
+### Getting Started
 * [Framework in Five Minutes](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes)
 * [Setting up Your Development Environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)  
 * [Manual Installation of the Adapt Framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework)
@@ -9,7 +9,7 @@
 
 ----------------
 
-###Course Authoring
+### Course Authoring
 * [Creating Your First Course](https://github.com/adaptlearning/adapt_framework/wiki/Creating-your-first-course)
 * [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course)
 * [Core Plugins in the Adapt Learning Framework](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework)
@@ -42,7 +42,7 @@
 
 ----------------
 
-###Framework Development  
+### Framework Development  
 * [Contributing to the Adapt Framework](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Framework)  
 * [Git Flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)  
 * [Adapt API](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-API)  
@@ -55,7 +55,7 @@
 
 ----------------
 
-###Plugin Development
+### Plugin Development
 * [Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Plugins)
 * [Developing Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins)
 * [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide:-components)
@@ -70,6 +70,6 @@
 
 ----------------
 
-###Resources
+### Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)  
